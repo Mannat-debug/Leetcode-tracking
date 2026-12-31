@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/Mannat-debug/Leetcode-tracking/tree/master/0007-reverse-integer) |
+| [0204-count-primes](https://github.com/Mannat-debug/Leetcode-tracking/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/Mannat-debug/Leetcode-tracking/tree/master/0258-add-digits) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Mannat-debug/Leetcode-tracking/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 ## Simulation
@@ -14,5 +15,26 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Mannat-debug/Leetcode-tracking/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/Mannat-debug/Leetcode-tracking/tree/master/0258-add-digits) |
+## Array
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Mannat-debug/Leetcode-tracking/tree/master/0204-count-primes) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Mannat-debug/Leetcode-tracking/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Mannat-debug/Leetcode-tracking/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Mannat-debug/Leetcode-tracking/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Mannat-debug/Leetcode-tracking/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
