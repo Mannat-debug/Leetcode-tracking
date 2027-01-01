@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Mannat-debug/Leetcode-tracking/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0204-count-primes](https://github.com/Mannat-debug/Leetcode-tracking/tree/master/0204-count-primes) |
 | [0485-max-consecutive-ones](https://github.com/Mannat-debug/Leetcode-tracking/tree/master/0485-max-consecutive-ones) |
 | [1480-running-sum-of-1d-array](https://github.com/Mannat-debug/Leetcode-tracking/tree/master/1480-running-sum-of-1d-array) |
@@ -50,4 +51,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/Mannat-debug/Leetcode-tracking/tree/master/1672-richest-customer-wealth) |
+## Two Pointers
+|  |
+| ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Mannat-debug/Leetcode-tracking/tree/master/0026-remove-duplicates-from-sorted-array) |
 <!---LeetCode Topics End-->
